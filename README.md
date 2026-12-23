@@ -43,7 +43,7 @@ The following materials fail the Four Pillars and are excluded from the Media de
 - **Blank Notebooks & Generic Unbranded Goods:**
   - Fails Pillar 1 (Message). They contain no pre-existing narrative or information but are still catalogged on the separate Blank Carriers Table.
 - **Ephemeral Live Events (Unrecorded):**
-  - Fails Pillar 2 & 4. A live concert or sports game cannot be widely accessed after it happens, and it is not a stored format. (Only broadcasts or recordings of the event count as Media).
+  - Fails Pillar 2 & 4. A live concert or sports game cannot be accessed after it happens, and it is not a stored format. (Only broadcasts or recordings of the event count as Media).
 - **Playback-Only Devices (Jukeboxes without built-in audio, record players, empty cabinets):**
   - Fails Pillar 1 (Message). A player with no content of its own carries no message. A jukebox or arcade machine with built-in audio or games is cataloged under Arcades & Jukeboxes. (Note: They are not Media, but can be cataloged standalone as entity metadata)
 - **Attractions & Venues (Theme Park Rides, Escape Rooms, Playgrounds, Hotels):**
