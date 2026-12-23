@@ -5,39 +5,51 @@ A free, unpaid hobby project: a website (a real .com) that catalogs media works 
 This repository holds the data design. The code is still to be written.
 
 ## (Deep Archives') Primary Definition of (Sequential-Based) Media
-The Four Pillars of Inclusion within the Catalog Table
+
+### The Four Pillars of Inclusion within the Catalog Table
+
 To be classified as Media within Deep Archives, an artifact must successfully pass all four mandatory criteria:
-Pillar 1: Message: It must contain a narrative, factual information, artistic expression, or a designed interactive experience. (This covers art books with minimal text, pure utility software, and abstract visual sequences).
-Pillar 2: Communication Type: It must convey this message primarily through Text, Audio, Sequential or Time-based Visual content (such as comics, slideshows, art books, and video), or Interactive systems, delivered through a recorded, stored, or transmitted format, or as a manufactured, distributed product with fixed rules (such as a board game or pinball machine), rather than a live occurrence.
-Pillar 3: Consumer Level: For general public consumption or professional use.
-Pillar 4: Accessibility: It must have been published, broadcast, or distributed to the public. This includes limited-run, promotional, fan-distributed, gray-market, and unofficial releases (bootlegs). Excluded: Abandoned projects and unreleased prototypes do not receive their own URL and are only mentioned within the Work/Company/Author entity pages.
-1. Core Media (The Works)
-Definition: Artifacts that pass all four pillars and act solely as a carrier for a published Message.
-Examples: Books, eBooks, Movies, TV Broadcasts, Websites, Vinyl, CDs, DVDs, Blu-rays.
-Why it passes: It is a Accessible, consumer-level product that uses text/audio/visuals to deliver a message.
-2. Interactive / Hybrid Media (The Play)
-Definition: Consumer-level physical or digital systems that require user interaction (rules, mechanics, or hardware) to experience the designed narrative, puzzle, or content.
-Examples: Tabletop Games (Board Games, Tabletop RPGs, Playable Card Games), Video Games, View-Master Reels.
-Why it passes: It uses an interactive system to deliver a designed message/experience to the consumer.
+
+- **Pillar 1: Message:** It must contain a narrative, factual information, artistic expression, or a designed interactive experience. (This covers art books with minimal text, pure utility software, and abstract visual sequences).
+- **Pillar 2: Communication Type:** It must convey this message primarily through Text, Audio, Sequential or Time-based Visual content (such as comics, slideshows, art books, and video), or Interactive systems, delivered through a recorded, stored, or transmitted format, or as a manufactured, distributed product with fixed rules (such as a board game or pinball machine), rather than a live occurrence.
+- **Pillar 3: Consumer Level:** For general public consumption or professional use.
+- **Pillar 4: Accessibility:** It must have been published, broadcast, or distributed to the public. This includes limited-run, promotional, fan-distributed, gray-market, and unofficial releases (bootlegs). Excluded: Abandoned projects and unreleased prototypes do not receive their own URL and are only mentioned within the Work/Company/Author entity pages.
+
+### 1. Core Media (The Works)
+
+- **Definition:** Artifacts that pass all four pillars and act solely as a carrier for a published Message.
+- **Examples:** Books, eBooks, Movies, TV Broadcasts, Websites, Vinyl, CDs, DVDs, Blu-rays.
+- **Why it passes:** It is a Accessible, consumer-level product that uses text/audio/visuals to deliver a message.
+
+### 2. Interactive / Hybrid Media (The Play)
+
+- **Definition:** Consumer-level physical or digital systems that require user interaction (rules, mechanics, or hardware) to experience the designed narrative, puzzle, or content.
+- **Examples:** Tabletop Games (Board Games, Tabletop RPGs, Playable Card Games), Video Games, View-Master Reels.
+- **Why it passes:** It uses an interactive system to deliver a designed message/experience to the consumer.
+
 (Note: Physical merchandise, action figures, and promotional items are classified under a separate "Paratext" framework and are not considered Media under this definition.)
-Exclusions & Rationale
+
+### Exclusions & Rationale
+
 The following materials fail the Four Pillars and are excluded from the Media definition:
-Standalone Static Images (Photographs, Paintings, Posters, Single Illustrations, Signs, Stickers): 
-Fails Pillar 2. A single image is not Sequential-Based Media: it has no order, progression, or duration. Video and slideshows pass because they present images in sequence over time, and comics pass because panels are read in sequence. Images that are part of a larger sequential work, such as illustrations inside a book or a published photobook, are included as part of that work.
-Maps & Cartographic Images:
-Fails Pillar 3 (Consumer Level). Maps are specialized navigational tools that are functionally the same content format as static images rather than narrative or informational consumer media. This does not apply to narrative or story-based maps shown on Videos, Slideshows, & Networked Media.
-Undistributed Materials (Prototypes, Personal Documents, Private Websites, Undistributed Microforms):
-Fails Pillar 4 (Accessibility), and in archival cases may also fail Pillar 3 (Consumer Level). Materials that were never published, broadcast, sold, or publicly distributed are excluded from standalone Media records. This includes unreleased prototypes and unpublished manuscripts (prototype books never sold, unreleased movies, unreleased DVDs, albums, or games), private and personal documents (personal diaries, letters, personal tax statements/records), private or never-released websites and digital products, and undistributed microforms (microfilm/fiche) held strictly as archival/professional materials rather than consumer-accessible media. These items do not receive their own record URL; they are only cataloged or mentioned as metadata within their parent Work, Company, Library, or Entity pages.
-Exceptions that pass: A published book collecting diaries/letters, a public government tax portal, a publicly released facsimile edition of a prototype/manuscript, or a microform edition that was commercially published/distributed to libraries or the public passes Pillar 4 and is included as Media.
-Blank Notebooks & Generic Unbranded Goods:
-Fails Pillar 1 (Message). They contain no pre-existing narrative or information but are still catalogged on the separate Blank Carriers Table.
-Ephemeral Live Events (Unrecorded):
-Fails Pillar 2 & 4. A live concert or sports game cannot be widely accessed after it happens, and it is not a stored format. (Only broadcasts or recordings of the event count as Media).
-Playback-Only Devices (Jukeboxes without built-in audio, record players, empty cabinets):
-Fails Pillar 1 (Message). A player with no content of its own carries no message. A jukebox or arcade machine with built-in audio or games is cataloged under Arcades & Jukeboxes. (Note: They are not Media, but can be cataloged standalone as entity metadata)
-Attractions & Venues (Theme Park Rides, Escape Rooms, Playgrounds, Hotels):
-Fails Pillar 2. The primary experience is physical space, motion, or participation, not stored content played back. Any stored audio or video inside is a component of the attraction. A component that was also published on its own is cataloged separately as its own Work.
-CONTENT FORMAT — DEFINITION
+
+- **Standalone Static Images (Photographs, Paintings, Posters, Single Illustrations, Signs, Stickers):**
+  - Fails Pillar 2. A single image is not Sequential-Based Media: it has no order, progression, or duration. Video and slideshows pass because they present images in sequence over time, and comics pass because panels are read in sequence. Images that are part of a larger sequential work, such as illustrations inside a book or a published photobook, are included as part of that work.
+- **Maps & Cartographic Images:**
+  - Fails Pillar 3 (Consumer Level). Maps are specialized navigational tools that are functionally the same content format as static images rather than narrative or informational consumer media. This does not apply to narrative or story-based maps shown on Videos, Slideshows, & Networked Media.
+- **Undistributed Materials (Prototypes, Personal Documents, Private Websites, Undistributed Microforms):**
+  - Fails Pillar 4 (Accessibility), and in archival cases may also fail Pillar 3 (Consumer Level). Materials that were never published, broadcast, sold, or publicly distributed are excluded from standalone Media records. This includes unreleased prototypes and unpublished manuscripts (prototype books never sold, unreleased movies, unreleased DVDs, albums, or games), private and personal documents (personal diaries, letters, personal tax statements/records), private or never-released websites and digital products, and undistributed microforms (microfilm/fiche) held strictly as archival/professional materials rather than consumer-accessible media. These items do not receive their own record URL; they are only cataloged or mentioned as metadata within their parent Work, Company, Library, or Entity pages.
+  - Exceptions that pass: A published book collecting diaries/letters, a public government tax portal, a publicly released facsimile edition of a prototype/manuscript, or a microform edition that was commercially published/distributed to libraries or the public passes Pillar 4 and is included as Media.
+- **Blank Notebooks & Generic Unbranded Goods:**
+  - Fails Pillar 1 (Message). They contain no pre-existing narrative or information but are still catalogged on the separate Blank Carriers Table.
+- **Ephemeral Live Events (Unrecorded):**
+  - Fails Pillar 2 & 4. A live concert or sports game cannot be widely accessed after it happens, and it is not a stored format. (Only broadcasts or recordings of the event count as Media).
+- **Playback-Only Devices (Jukeboxes without built-in audio, record players, empty cabinets):**
+  - Fails Pillar 1 (Message). A player with no content of its own carries no message. A jukebox or arcade machine with built-in audio or games is cataloged under Arcades & Jukeboxes. (Note: They are not Media, but can be cataloged standalone as entity metadata)
+- **Attractions & Venues (Theme Park Rides, Escape Rooms, Playgrounds, Hotels):**
+  - Fails Pillar 2. The primary experience is physical space, motion, or participation, not stored content played back. Any stored audio or video inside is a component of the attraction. A component that was also published on its own is cataloged separately as its own Work.
+
+## CONTENT FORMAT — DEFINITION
 Content Format is the primary expressive modality and interaction model by which a Work delivers its designed message. It classifies the Work’s main channel or behavior—not the Media Product Type (how/when it is accessed), not Work Structure (Standalone vs Program), not Topic/Genre, and not the carrier/technology.
 
 Every definition below is still a work in progress
