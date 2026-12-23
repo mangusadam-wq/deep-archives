@@ -56,7 +56,7 @@ Spoken-word boundary:
 
 Input: a spreadsheet (TSV) of about 300,000 websites and databases, each with a Wikidata ID (a few were added by hand and have none).
 
-Needed: a script that reads it, checks each item's Wikidata classes against two lists (one for "is a database", one for "is about media"), and writes a new file marking which ones are media databases. Rows should be written as the script goes, so a crash loses nothing, and the script should explain each step in plain English and be tested on the first 100 rows.
+Needed: a script that reads it, checks each item's Wikidata classes against two lists (one for "is a database", one for "is about media"), and writes a new file marking which ones are media databases. Rows should be written as the script goes, since I personally stronger perfer live readable updating tsv files.
 
 Later tasks: five more yes/no questions per site (ratings, hosts content, searchable or popularity data, marketplace, merchandise metadata).
 
