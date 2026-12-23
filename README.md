@@ -51,6 +51,157 @@ Why “Audio Work” instead of “Audio”: Audio is a signal or channel; Audio
 Spoken-word boundary: Audio dramas, radio plays, adapted GraphicAudio/comic audio, and scripted full-cast performances are Audio Works, not Publications, because they are dramatic performances or adaptations rather than written text read verbatim. Verbatim audio editions remain manifestations of the same Publication Work—tagged with both Publication and Audio Work at the Artifact level (and at the Work level only when part of the original or day-one release).
 Spoken-word boundary: 
 -----
+## Media Taxonomy
+If a Work Type is seen in more than one Work Type List, the Series, Work, or Artifact needs to be specified which parent Work Type(s) or Content Format(s) it belongs to.
+“/” in a Work Type means one, the other, or both options need to be specified.
+Content Format 1. Game
+Work Types:
+Tabletop Games
+Video Games
+Object-Based Arcade Games
+Telecommunication Games
+Content Format 2. Publication
+Work Structure: Monographs
+Work Types:
+Books
+Magazines
+Newspapers
+Zines
+Documents
+Dictionaries
+Manuscripts
+Tabletop Manuals
+Newsletters
+Work Structure: Periodicals
+Books
+Magazines
+Newspapers
+Zines
+Documents
+Manuscripts
+Newsletters
+Content Format 3. Audio Work
+Work Structure: Standalone Audio
+Music Work Types:
+Songs
+Soundtracks
+Non-Musical Sound Arts
+Live Event Recordings
+Non Music Work Types:
+Primarily Spoken Word Recordings
+Audio Dramas
+Ambiences
+Electronic Signals
+Extended SFXs
+Commercials
+Live Event Recordings
+Audio News
+Ringtones
+Work Structure: Audio Programs
+Work Types:
+Podcasts
+Radio Shows
+Audio Drama Series
+Sports Leagues/Sports Organizations
+Content Format 4. Video
+Work Structure: Discrete Videos
+Work Types:
+Movies
+TV Shows (via TV Mini Series)
+Video News
+User-Generated Videos
+Non-Live One-Off Video Broadcasts
+Commercials
+Live Event Recordings
+Interactive Videos
+Music Videos
+Work Structure: Video Programs
+Work Types:
+TV Shows
+Sports Leagues/Sports Organizations
+Video Web Series
+Live Event Programs
+Content Format 5. Slideshow
+Work Structure: Discrete Slideshows
+Work Types:
+Presentation Decks
+Photo Galleries
+Commercials
+Non-Live One-Off Slideshow Broadcasts
+Music Slideshows
+Filmstrips
+User-Generated Slideshows
+Stereoscopic Slide Reels
+Flipbooks
+Work Structure: Slide Programs
+Work Types:
+Serialized Slideshows
+Ongoing Photo Blogs/Slideshow Vlogs
+Teletext/Videotex Services
+Content Format 6. Software
+Work Types:
+Operating Systems
+Utility Applications
+Server & Network Softwares
+Plugins & Extensions
+SDKs, Runtimes & Middlewares
+Firmwares
+Browers
+Desktop Clients
+File-Hosting Service/Synchronization Services
+E-Learning Platforms/LMS Applications
+Content Format 7. Networked Media
+Platform Work Types:
+Streaming Services
+Social Networks
+Discussion Platforms
+Online Marketplaces
+Wikis/Encyclopedias
+Online Databases
+Creative Applications
+Video-Sharing Platforms
+Social Catalogings
+AI Platforms
+Static Websites/Fansites
+Search Engines
+Desktop Clients
+Virtual Worlds
+Game Creation Systems
+Discussion Protocols/Decentralized Networks
+Restaurant Ordering Platforms
+Software Landing Pages
+Download Portals
+Webmail
+File-Hosting Service/Synchronization Service
+Institutional Portal
+E-Learning Platforms/LMS
+Non-Platform Work Types:
+Static Websites/Fansites
+Desktop Clients
+Discussion Protocols/Decentralized Networks
+Software Landing Pages
+Download Portals
+Webmail
+E-Learning Platforms/LMS
+Media Channels
+1. Physical
+2. Broadcast
+3. Telecommunication
+4. Digital
+Media Product Type (The where & how you access the artifacts to expierence this media, I have not created the dedicated definition of media product type just yet)
+1. Physical Tabletop Games - Physical
+2. Page Bound Media - Physical
+3. Magnified Media - Physical
+4. Interchangeable Media - Physical
+5. Embedded General-Purpose Software - Physical
+6. Embedded Dedicated Devices - Physical
+7. Theatrical Screenings - Physical, Broadcast, Digital (via Digital Broadcast)
+8. TV Broadcasts - Broadcast
+9. Radio - Broadcast
+10. Dedicated Amusement Cabinets - Physical
+12. Telecommunications - Telecommunication
+13. Digital - Digital
+14. Multimedia - Physical With/Without Telecommunication Only.
 
 ## Task 1: is it a media database?
 
