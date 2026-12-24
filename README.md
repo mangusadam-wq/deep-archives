@@ -4,23 +4,6 @@ A free, unpaid hobby project: a website (a real .com) that catalogs media works 
 
 This repository holds the data design. The code is still to be written.
 
-## Current Need — Task 1: Media Database Classifier
-
-Before building the web application (planned for Django), we need a standalone data-processing script to filter our initial platform list.
-
-* **Input:** A `.tsv` file containing over ~300,000 platforms, each mapped to a Wikidata Q-ID (a small subset were added manually and have blank/null IDs).
-* **Data Source:** Local full uncompressed Wikidata JSON dump (or Wikidata API/SPARQL, depending on speed).
-* **Logic:** 
-  1. Read the input `.tsv` row by row.
-  2. Look up the item's Wikidata classes (`P31` / `P279` hierarchy) and check them against two reference lists:
-     * **List A:** *"Is a database"*
-     * **List B:** *"Is about media"*
-  3. Flag whether the row qualifies as a Media Database.
-* **Output Requirements:**
-  * Write results to a new `.tsv` file **live/incrementally as the script runs** (flushing line-by-line so progress is human-readable and safe from crashes).
-* **Upcoming Tasks (Future Phases):**
-  * Five additional boolean/classification checks per site: *(1) has ratings, (2) hosts content, (3) has searchable/popularity data, (4) acts as a marketplace, (5) includes merchandise metadata.*
-
 ## (Deep Archives') Primary Definition of (Sequential-Based) Media
 
 ### The Four Pillars of Inclusion within the Catalog Table
